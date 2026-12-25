@@ -1,16 +1,29 @@
+
 # Microsoft Copilot Studio & AI Agents
 
-![Microsoft Copilot Studio and AI Agents](assets/repository-cover.png)
+![TechGiantInfo Copilot Studio & AI Agents](assets/copilot-studio-ai-agents-banner.png)
 
-A personal technical portfolio focused on Microsoft Copilot Studio, conversational AI agents, knowledge-based assistance, and intelligent business process automation.
+Conversational AI, knowledge-based intelligent agents and business process automation using Microsoft Copilot Studio and Microsoft Power Automate.
 
-This repository documents practical AI agent designs and demonstration use cases for common business requirements, including employee assistance, customer support, IT helpdesk operations, and Power Automate integrations.
+Presented by **TechGiantInfo Private Limited** as part of its AI Automation and Microsoft Power Platform technical portfolio.
+
+[Official Website](https://techgiantinfo.com/) | [AI & Automation Services](https://techgiantinfo.com/ai-automation/)
+
+## Overview
+
+This repository showcases practical AI agent designs and demonstration use cases for common business requirements, including employee assistance, customer support, IT helpdesk operations, and Power Automate integrations.
+
+The portfolio explores how conversational AI, organizational knowledge sources and automated workflows can support business operations and improve access to information.
+
+**Project status:** Technical portfolio demonstrations and proposed AI agent architectures, not verified production deployments or completed client implementations.
 
 ## Featured Demo Projects
 
 ### 1. HR Employee Support Agent
 
 An AI-powered employee assistance agent designed to answer HR-related questions using organizational knowledge sources and guide employees toward appropriate HR support when required.
+
+![HR Employee Support Agent Architecture](assets/hr-employee-support-agent.png)
 
 **Key concepts:**
 
@@ -27,6 +40,8 @@ An AI-powered employee assistance agent designed to answer HR-related questions 
 
 A conversational customer support agent designed to assist customers with product information, frequently asked questions, troubleshooting, and issue resolution.
 
+![Customer Support AI Agent Architecture](assets/customer-support-ai-agent.png)
+
 **Key concepts:**
 
 - Customer intent identification
@@ -41,6 +56,8 @@ A conversational customer support agent designed to assist customers with produc
 ### 3. IT Helpdesk & Ticket Automation Agent
 
 An IT support agent designed to provide troubleshooting assistance and initiate automated support ticket creation when an issue requires further investigation.
+
+![IT Helpdesk and Ticket Automation Agent Architecture](assets/it-helpdesk-ticket-agent.png)
 
 **Key concepts:**
 
@@ -70,7 +87,7 @@ An IT support agent designed to provide troubleshooting assistance and initiate 
 ## Technologies & Platforms
 
 | Technology | Intended Application |
-|---|---|
+| --- | --- |
 | Microsoft Copilot Studio | Conversational AI agent design |
 | Microsoft Power Automate | Workflow automation and agent actions |
 | Microsoft SharePoint | Knowledge sources and business records |
@@ -87,6 +104,7 @@ copilot-studio-ai-agents/
 ├── README.md
 ├── assets/
 │   ├── README.md
+│   ├── copilot-studio-ai-agents-banner.png
 │   ├── repository-cover.png
 │   ├── hr-employee-support-agent.png
 │   ├── customer-support-ai-agent.png
@@ -137,28 +155,55 @@ The agent designs in this repository explore practical automation opportunities 
 - Business process automation
 - Microsoft 365 productivity workflows
 
-## Related Portfolio
+## Related Technical Portfolio
 
-Explore my Microsoft Power Automate workflow portfolio for additional business process automation use cases:
+Explore additional automation concepts and integration patterns:
 
-[Microsoft Power Automate Workflows](https://github.com/sumitkumar0303/power-automate-workflows)
+- [API Integration & Automation](https://github.com/techgiantinfo-private-limited/api-integration-automation)
+- [Power Automate Desktop & RPA](https://github.com/techgiantinfo-private-limited/power-automate-desktop-rpa)
+- [Microsoft Power Automate Workflows — Original Portfolio](https://github.com/sumitkumar0303/power-automate-workflows)
 
-## Project Scope
+## Project Scope & Disclaimer
 
-This repository is a personal technical learning and demonstration portfolio.
+This repository presents technical portfolio demonstrations developed for learning, solution design, and AI agent implementation guidance.
 
-The projects use illustrative business scenarios, synthetic sample data, conceptual architecture diagrams, and reference configurations.
+- The projects use illustrative business scenarios, synthetic sample data, conceptual architecture diagrams, and reference configurations.
+- The configurations are intended for documentation and implementation guidance rather than direct import into Microsoft Copilot Studio.
+- The illustrations represent proposed agent architectures, not live application screenshots.
+- Sample conversations and expected test outcomes do not represent verified production execution.
+- These projects are not presented as completed client engagements or production deployments.
 
-The configurations are intended for documentation and implementation guidance rather than direct import into Microsoft Copilot Studio.
+This portfolio is not affiliated with or endorsed by Microsoft.
 
-The illustrations represent proposed agent architectures, not live application screenshots. Sample conversations and expected test outcomes do not represent verified production execution.
+## About TechGiantInfo
 
-These projects are not presented as completed client engagements or production deployments.
+TechGiantInfo Private Limited provides web development, Microsoft Power Platform, AI automation and business process integration services.
 
-## Author
+Our focus is on helping businesses connect applications, reduce repetitive manual work, and design intelligent automation solutions around their operational requirements.
 
-**Sumit Kumar**
+- [Official Website](https://techgiantinfo.com/)
+- [AI & Automation Services](https://techgiantinfo.com/ai-automation/)
+- [Web Development Services](https://techgiantinfo.com/web-development/)
+- [Official GitHub Profile](https://github.com/techgiantinfo-private-limited)
 
-Focused on Microsoft Power Automate, Copilot Studio, AI agents, workflow automation, and business application integrations.
+## Original Author & Attribution
 
-GitHub: [sumitkumar0303](https://github.com/sumitkumar0303)
+This repository is a fork of the original technical portfolio developed by [Sumit Kumar](https://github.com/sumitkumar0303).
+
+**Original repository:** [sumitkumar0303/copilot-studio-ai-agents](https://github.com/sumitkumar0303/copilot-studio-ai-agents)
+
+This fork presents the original technical demonstrations under TechGiantInfo's company portfolio branding while preserving the original authorship, technical content and contribution history.
+
+The demonstrations are illustrative technical examples and are not presented as completed client projects or verified production deployments.
+
+## Official Resources
+
+- [Microsoft Copilot Studio Documentation](https://learn.microsoft.com/en-us/microsoft-copilot-studio/)
+- [Microsoft Power Automate Documentation](https://learn.microsoft.com/en-us/power-automate/)
+- [Microsoft Power Platform Documentation](https://learn.microsoft.com/en-us/power-platform/)
+
+---
+
+**TechGiantInfo Private Limited**
+
+Microsoft Power Platform | Copilot Studio | AI Agents | Business Automation | Web Development
